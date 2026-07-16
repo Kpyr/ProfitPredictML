@@ -1,6 +1,7 @@
 # Local/private workspace
 /temp/
 /Task/
+/data/
 /.idea/
 /.venv/
 /.DS_Store
